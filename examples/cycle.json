@@ -1,0 +1,35 @@
+{
+  "verdict": "pass",
+  "samples": 17,
+  "commands": 2,
+  "confirmed": 2,
+  "gaps_ms": [],
+  "limits": {
+    "on_rpm": 900,
+    "off_rpm": 100,
+    "dwell_ms": 100,
+    "max_gap_ms": 100,
+    "start_ms": 500,
+    "stop_ms": 400
+  },
+  "events": [
+    {
+      "kind": "start",
+      "command_ms": 200,
+      "deadline_ms": 700,
+      "outcome": "confirmed",
+      "at_ms": 600,
+      "first_sample_ms": 500,
+      "latency_ms": 400
+    },
+    {
+      "kind": "stop",
+      "command_ms": 1000,
+      "deadline_ms": 1400,
+      "outcome": "confirmed",
+      "at_ms": 1400,
+      "first_sample_ms": 1300,
+      "latency_ms": 400
+    }
+  ]
+}

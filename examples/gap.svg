@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="476" viewBox="0 0 980 476" font-family="DejaVu Sans, sans-serif">
+<title>Motor Replay — sampled command, speed and event decisions</title>
+<rect width="980" height="476" fill="#fff" rx="12"/>
+<rect width="980" height="70" fill="#112f3b"/>
+<text x="28" y="43" fill="#ffffff" font-size="24" text-anchor="start" font-weight="700">Motor Replay</text>
+<text x="232" y="42" fill="#9adad2" font-size="14" text-anchor="start" font-weight="400">COMMAND &amp; SPEED   /   OFFLINE TRACE</text>
+<text x="946" y="43" fill="#ffffff" font-size="21" text-anchor="end" font-weight="700">REVIEW</text>
+<rect x="334.0" width="216.000" y="88" height="233" fill="#fff0cf"><title>Missing samples</title></rect>
+<line x1="118.0" y1="88" x2="118.0" y2="324" stroke="#d8e2e4" stroke-width="1" stroke-dasharray="none"/>
+<text x="118.0" y="346" fill="#506575" font-size="13" text-anchor="middle" font-weight="400">0</text>
+<line x1="280.0" y1="88" x2="280.0" y2="324" stroke="#d8e2e4" stroke-width="1" stroke-dasharray="none"/>
+<text x="280.0" y="346" fill="#506575" font-size="13" text-anchor="middle" font-weight="400">300</text>
+<line x1="442.0" y1="88" x2="442.0" y2="324" stroke="#d8e2e4" stroke-width="1" stroke-dasharray="none"/>
+<text x="442.0" y="346" fill="#506575" font-size="13" text-anchor="middle" font-weight="400">600</text>
+<line x1="604.0" y1="88" x2="604.0" y2="324" stroke="#d8e2e4" stroke-width="1" stroke-dasharray="none"/>
+<text x="604.0" y="346" fill="#506575" font-size="13" text-anchor="middle" font-weight="400">900</text>
+<line x1="766.0" y1="88" x2="766.0" y2="324" stroke="#d8e2e4" stroke-width="1" stroke-dasharray="none"/>
+<text x="766.0" y="346" fill="#506575" font-size="13" text-anchor="middle" font-weight="400">1200</text>
+<line x1="928.0" y1="88" x2="928.0" y2="324" stroke="#d8e2e4" stroke-width="1" stroke-dasharray="none"/>
+<text x="928.0" y="346" fill="#506575" font-size="13" text-anchor="middle" font-weight="400">1500</text>
+<text x="26" y="110" fill="#143442" font-size="14" text-anchor="start" font-weight="700">RUN</text>
+<text x="103" y="99" fill="#506575" font-size="14" text-anchor="end" font-weight="400">1</text>
+<text x="103" y="134" fill="#506575" font-size="14" text-anchor="end" font-weight="400">0</text>
+<text x="26" y="165" fill="#143442" font-size="14" text-anchor="start" font-weight="700">RPM</text>
+<text x="26" y="346" fill="#143442" font-size="14" text-anchor="start" font-weight="700">Δt (ms)</text>
+<line x1="118" y1="224.459" x2="928" y2="224.459" stroke="#8a9ba0" stroke-width="1.2" stroke-dasharray="5 5"/>
+<line x1="118" y1="304.051" x2="928" y2="304.051" stroke="#8a9ba0" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="103" y="221.459" fill="#506575" font-size="13" text-anchor="end" font-weight="400">900</text>
+<text x="103" y="316.051" fill="#506575" font-size="13" text-anchor="end" font-weight="400">100</text>
+<line x1="118" y1="315" x2="928" y2="315" stroke="#d8e2e4" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="118.0" cy="130" r="3.6" fill="#3456b0"><title>0 ms · run 0 · 0 rpm</title></circle>
+<circle cx="118.0" cy="314.0" r="3.6" fill="#007a69"><title>0 ms · run 0 · 0 rpm</title></circle>
+<line x1="118.0" y1="130" x2="172.0" y2="130" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="172.0" y1="130" x2="172.0" y2="130" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="118.0" y1="314.0" x2="172.0" y2="313.503" stroke="#007a69" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="172.0" cy="130" r="3.6" fill="#3456b0"><title>100 ms · run 0 · 5 rpm</title></circle>
+<circle cx="172.0" cy="313.503" r="3.6" fill="#007a69"><title>100 ms · run 0 · 5 rpm</title></circle>
+<line x1="172.0" y1="130" x2="226.0" y2="130" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="226.0" y1="130" x2="226.0" y2="95" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="172.0" y1="313.503" x2="226.0" y2="309.026" stroke="#007a69" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="226.0" cy="95" r="3.6" fill="#3456b0"><title>200 ms · run 1 · 50 rpm</title></circle>
+<circle cx="226.0" cy="309.026" r="3.6" fill="#007a69"><title>200 ms · run 1 · 50 rpm</title></circle>
+<line x1="226.0" y1="95" x2="280.0" y2="95" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="280.0" y1="95" x2="280.0" y2="95" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="226.0" y1="309.026" x2="280.0" y2="269.23" stroke="#007a69" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="280.0" cy="95" r="3.6" fill="#3456b0"><title>300 ms · run 1 · 450 rpm</title></circle>
+<circle cx="280.0" cy="269.23" r="3.6" fill="#007a69"><title>300 ms · run 1 · 450 rpm</title></circle>
+<line x1="280.0" y1="95" x2="334.0" y2="95" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="334.0" y1="95" x2="334.0" y2="95" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="280.0" y1="269.23" x2="334.0" y2="220.48" stroke="#007a69" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="334.0" cy="95" r="3.6" fill="#3456b0"><title>400 ms · run 1 · 940 rpm</title></circle>
+<circle cx="334.0" cy="220.48" r="3.6" fill="#007a69"><title>400 ms · run 1 · 940 rpm</title></circle>
+<circle cx="550.0" cy="95" r="3.6" fill="#3456b0"><title>800 ms · run 1 · 1390 rpm</title></circle>
+<circle cx="550.0" cy="175.709" r="3.6" fill="#007a69"><title>800 ms · run 1 · 1390 rpm</title></circle>
+<line x1="550.0" y1="95" x2="604.0" y2="95" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="604.0" y1="95" x2="604.0" y2="95" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="550.0" y1="175.709" x2="604.0" y2="174.714" stroke="#007a69" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="604.0" cy="95" r="3.6" fill="#3456b0"><title>900 ms · run 1 · 1400 rpm</title></circle>
+<circle cx="604.0" cy="174.714" r="3.6" fill="#007a69"><title>900 ms · run 1 · 1400 rpm</title></circle>
+<line x1="604.0" y1="95" x2="658.0" y2="95" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="658.0" y1="95" x2="658.0" y2="130" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="604.0" y1="174.714" x2="658.0" y2="179.689" stroke="#007a69" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="658.0" cy="130" r="3.6" fill="#3456b0"><title>1000 ms · run 0 · 1350 rpm</title></circle>
+<circle cx="658.0" cy="179.689" r="3.6" fill="#007a69"><title>1000 ms · run 0 · 1350 rpm</title></circle>
+<line x1="658.0" y1="130" x2="712.0" y2="130" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="712.0" y1="130" x2="712.0" y2="130" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="658.0" y1="179.689" x2="712.0" y2="246.347" stroke="#007a69" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="712.0" cy="130" r="3.6" fill="#3456b0"><title>1100 ms · run 0 · 680 rpm</title></circle>
+<circle cx="712.0" cy="246.347" r="3.6" fill="#007a69"><title>1100 ms · run 0 · 680 rpm</title></circle>
+<line x1="712.0" y1="130" x2="766.0" y2="130" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="766.0" y1="130" x2="766.0" y2="130" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="712.0" y1="246.347" x2="766.0" y2="293.107" stroke="#007a69" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="766.0" cy="130" r="3.6" fill="#3456b0"><title>1200 ms · run 0 · 210 rpm</title></circle>
+<circle cx="766.0" cy="293.107" r="3.6" fill="#007a69"><title>1200 ms · run 0 · 210 rpm</title></circle>
+<line x1="766.0" y1="130" x2="820.0" y2="130" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="820.0" y1="130" x2="820.0" y2="130" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="766.0" y1="293.107" x2="820.0" y2="304.051" stroke="#007a69" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="820.0" cy="130" r="3.6" fill="#3456b0"><title>1300 ms · run 0 · 100 rpm</title></circle>
+<circle cx="820.0" cy="304.051" r="3.6" fill="#007a69"><title>1300 ms · run 0 · 100 rpm</title></circle>
+<line x1="820.0" y1="130" x2="874.0" y2="130" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="874.0" y1="130" x2="874.0" y2="130" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="820.0" y1="304.051" x2="874.0" y2="313.005" stroke="#007a69" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="874.0" cy="130" r="3.6" fill="#3456b0"><title>1400 ms · run 0 · 10 rpm</title></circle>
+<circle cx="874.0" cy="313.005" r="3.6" fill="#007a69"><title>1400 ms · run 0 · 10 rpm</title></circle>
+<line x1="874.0" y1="130" x2="928.0" y2="130" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="928.0" y1="130" x2="928.0" y2="130" stroke="#3456b0" stroke-width="3" stroke-dasharray="none"/>
+<line x1="874.0" y1="313.005" x2="928.0" y2="314.0" stroke="#007a69" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="928.0" cy="130" r="3.6" fill="#3456b0"><title>1500 ms · run 0 · 0 rpm</title></circle>
+<circle cx="928.0" cy="314.0" r="3.6" fill="#007a69"><title>1500 ms · run 0 · 0 rpm</title></circle>
+<line x1="874.0" y1="88" x2="874.0" y2="320" stroke="#007a69" stroke-width="1.6" stroke-dasharray="4 4"/>
+<path d="M874.0 94l-6 -9h12z" fill="#007a69"><title>stop · confirmed · 1400 ms</title></path>
+<line x1="26" y1="367" x2="954" y2="367" stroke="#d8e2e4" stroke-width="1" stroke-dasharray="none"/>
+<text x="26" y="399" fill="#956013" font-size="17" text-anchor="start" font-weight="700">1 / 2 commands confirmed</text>
+<text x="950" y="399" fill="#143442" font-size="15" text-anchor="end" font-weight="400">13 samples   ·   1 gaps   ·   100 ms dwell</text>
+<line x1="28" y1="440" x2="54" y2="440" stroke="#3456b0" stroke-width="4" stroke-dasharray="none"/>
+<text x="64" y="445" fill="#143442" font-size="14" text-anchor="start" font-weight="400">Command</text>
+<line x1="212" y1="440" x2="238" y2="440" stroke="#007a69" stroke-width="4" stroke-dasharray="none"/>
+<text x="248" y="445" fill="#143442" font-size="14" text-anchor="start" font-weight="400">Speed</text>
+<line x1="396" y1="440" x2="422" y2="440" stroke="#007a69" stroke-width="4" stroke-dasharray="5 3"/>
+<text x="432" y="445" fill="#143442" font-size="14" text-anchor="start" font-weight="400">Confirmed</text>
+<line x1="580" y1="440" x2="606" y2="440" stroke="#bd461e" stroke-width="4" stroke-dasharray="5 3"/>
+<text x="616" y="445" fill="#143442" font-size="14" text-anchor="start" font-weight="400">Failed</text>
+<line x1="764" y1="440" x2="790" y2="440" stroke="#e7ac40" stroke-width="4" stroke-dasharray="none"/>
+<text x="800" y="445" fill="#143442" font-size="14" text-anchor="start" font-weight="400">Gap</text>
+</svg>
